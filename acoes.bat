@@ -1,30 +1,32 @@
 @echo off
-set "OUT=%USERPROFILE%\Desktop\diag_sys_audit.txt"
+set "DESKTOP_DIR=%USERPROFILE%\Desktop"
+if exist "%USERPROFILE%\OneDrive\Desktop" set "DESKTOP_DIR=%USERPROFILE%\OneDrive\Desktop"
+set "OUT=%DESKTOP_DIR%\diag_sys_audit.txt"
 
 echo === INICIO DA COLETA DE RECONHECIMENTO (SIMULACAO TABLETOP) === > "%OUT%"
 echo Data/Hora: %DATE% %TIME% >> "%OUT%"
-echo Hostname: %COMPUTERNAME% | Usuario: %USERNAME% | Dominio: %USERDOMAIN% >> "%OUT%"
+echo Hostname: %COMPUTERNAME% - Usuario: %USERNAME% - Dominio: %USERDOMAIN% >> "%OUT%"
 echo ================================================================ >> "%OUT%"
 echo. >> "%OUT%"
 
-echo [+] WHOAMI /ALL >> "%OUT%"
+echo [+] IDENTIDADE E PRIVILEGIOS (WHOAMI /ALL) >> "%OUT%"
 whoami /all >> "%OUT%" 2>&1
 echo ---------------------------------------------------------------- >> "%OUT%"
+echo. >> "%OUT%"
 
-echo [+] IPCONFIG /ALL >> "%OUT%"
+echo [+] CONFIGURACAO DE REDE (IPCONFIG /ALL) >> "%OUT%"
 ipconfig /all >> "%OUT%" 2>&1
 echo ---------------------------------------------------------------- >> "%OUT%"
+echo. >> "%OUT%"
 
-echo [+] NET USER /DOMAIN >> "%OUT%"
-net user /domain >> "%OUT%" 2>&1
-echo ---------------------------------------------------------------- >> "%OUT%"
-
-echo [+] NET LOCALGROUP ADMINISTRATORS >> "%OUT%"
+echo [+] ADMINISTRADORES LOCAIS (NET LOCALGROUP ADMINISTRATORS) >> "%OUT%"
 net localgroup administrators >> "%OUT%" 2>&1
 echo ---------------------------------------------------------------- >> "%OUT%"
+echo. >> "%OUT%"
 
-echo [+] SYSTEMINFO (OS e Dominio) >> "%OUT%"
-systeminfo | findstr /B /C:"OS" /C:"Domain" >> "%OUT%" 2>&1
+echo [+] USUARIOS LOCAIS (NET USER) >> "%OUT%"
+net user >> "%OUT%" 2>&1
 echo ---------------------------------------------------------------- >> "%OUT%"
 
+start notepad.exe "%OUT%"
 exit /b 0
