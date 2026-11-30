@@ -1,0 +1,23 @@
+---=== SUA REDE FOI COMPROMETIDA ===---
+
+Todos os arquivos criticos, bancos de dados e compartilhamentos da sua rede foram criptografados.
+Alem disso, dados corporativos sensiveis, registros financeiros, bases de clientes e credenciais internas foram exfiltrados para nossos servidores privados.
+
+NAO perca tempo tentando recuperar os arquivos por conta propria:
+- NAO modifique, renomeie ou exclua os arquivos bloqueados.
+- NAO utilize ferramentas de recuperacao de terceiros nem reinicie os servidores afetados.
+- Qualquer tentativa de alteracao sem nossa chave causara corrupcao permanente dos dados.
+
+O QUE ACONTECE SE VOCE NAO ENTRAR EM CONTATO:
+Todos os dados confidenciais exfiltrados serao publicados em nosso portal de vazamentos e notificados a clientes, parceiros e orgaos reguladores em 72 horas.
+
+COMO ENTRAR EM CONTATO:
+1. Baixe e instale o navegador Tor: https://www.torproject.org/download/
+2. Acesse nosso portal privado de negociacao: http://x7k9v2m8q4p1z6r3t5w8y0n2b4c6d8f0ajuntoh9j2l4k6m8p0q2r4t6v8x0z[.]onion
+3. Insira sua Chave de Acesso exclusiva para iniciar o atendimento:
+
+---=== CHAVE DE ACESSO ===---
+JNT-8842-9910-X9B4-7721
+---=======================---
+
+[Artefato Simulado - Exercicio Tecnico de Tabletop]
